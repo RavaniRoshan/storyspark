@@ -1,0 +1,7 @@
+{
+  "name": "StorySpark AI",
+  "description": "An interactive storytelling app for kids featuring AI-generated stories, illustrations, and narration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
